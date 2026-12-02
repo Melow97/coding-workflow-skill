@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coding Workflow"
+  short_description: "Investigate, patch and verify repository changes"
+  default_prompt: "Use $coding-workflow to investigate the reported issue, make a focused fix and document the test evidence."
